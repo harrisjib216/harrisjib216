@@ -23,7 +23,7 @@ I lead mobile at [Club](https://club.com), a social app where creators post, cha
 - **[WorkoutScript](https://github.com/harrisjib216/WorkoutScript)** lets you write Apple Watch interval workouts as text. `6x { 800m @ 3:50-4:00/km, recover 400m }` compiles to WorkoutKit, and mistakes come with one-tap fixes.
 - **[jos](https://github.com/harrisjib216/jos)** is a hobby operating system with its own boot loader.
 
-#### Faster than the default
+#### Want blazingly fast code?
 
 Three catalogs of libraries that claim to beat what you're using now. Each entry has the published benchmark, a grade for the evidence, and the catch: **[fastpp](https://github.com/harrisjib216/fastplusplus)** for C++, **[fastrust](https://github.com/harrisjib216/fastrust)** for Rust, and **[fastswift](https://github.com/harrisjib216/fastswift)** for Swift. More than 6,200 entries so far, including the claims that didn't hold up.
 
